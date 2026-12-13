@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mawaqe3.awel-shoghlana.workers.dev/sitemap.xml
